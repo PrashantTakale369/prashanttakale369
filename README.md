@@ -9,7 +9,7 @@
 
   <p>
     <strong>Machine Learning Engineering Intern @ Glance (InMobi Group)</strong><br />
-    Open-source contributor to <strong>Intel OpenVINO</strong> · Final-year B.Tech @ VIIT Pune<br />
+    Open-source contributor to <strong>Intel OpenVINO</strong> · Final-year B.Tech @ VIIT Pune · Currently ML Intern @Glance <br />
     LLM inference · Model compression · Multimodal AI · ML systems
   </p>
   
