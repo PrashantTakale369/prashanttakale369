@@ -25,6 +25,8 @@
 | Published a GPTQ INT4 Qwen3.6-27B checkpoint runnable on a single 24GB GPU | Qwen3.5-4B inference speedup in the ICML'26 Efficient Qwen competition | Ranked among 550+ competition submissions | DIPEX 2025, state-level winner for SamvaadSetu | Solved 500+ DSA problems on [LeetCode](https://leetcode.com/) and GeeksforGeeks |
 
 
+---
+
 ###  Technical writing
 
 I write about the *engineering decisions* behind the numbers: what we measured, what failed, and what trade-offs made the final system work.
@@ -35,6 +37,27 @@ I write about the *engineering decisions* behind the numbers: what we measured, 
 | **Running a 27B Model on a Single 24GB GPU: 54GB → 14GB VRAM** | Glance Engineering · July 2026 | [Read article ↗](https://engg.glance.com/running-27b-model-on-single-24gb-gpu-compressing-from-54gb-to-14gb-vram-with-near-baseline-44fad423a913) |
 | **Designing a Scalable Fashion Search Engine Using Vision-Language Intelligence** | Medium · February 2026 | [Read article ↗](https://medium.com/@prashantcp876/designing-a-scalable-fashion-search-engine-using-vision-language-intelligence-3df95a6dd6be) |
 | **ICML'26 Efficient Qwen Competition: Accelerating Qwen3.5-4B by 2.97×** | Medium · June 2026 | [Read article ↗](https://medium.com/@prashantcp876/icml26-efficient-qwen-competition-accelerated-2-97x-qwen3-5-4b-55443a9fbf47) |
+
+
+---
+
+
+### Open-source contributions
+
+Contributing to **Intel OpenVINO** and **OpenVINO GenAI**, with a focus on inference correctness, heterogeneous execution, speculative decoding and benchmarking.
+
+[![OpenVINO](https://img.shields.io/badge/OpenVINO-Runtime-0068B5?style=flat-square&logo=intel&logoColor=white)](https://github.com/openvinotoolkit/openvino)
+[![OpenVINO GenAI](https://img.shields.io/badge/OpenVINO-GenAI-0068B5?style=flat-square&logo=intel&logoColor=white)](https://github.com/openvinotoolkit/openvino.genai)
+
+| Contribution | Issue | Pull request | Status |
+|:--|:--:|:--:|:--|
+| **ARM64 : Preserve i32 arithmetic and comparison precision**<br>Address silent precision loss above 2²⁴ in CPU elementwise operations. | [#39337](https://github.com/openvinotoolkit/openvino/issues/39337) | [#39602](https://github.com/openvinotoolkit/openvino/pull/39602) | ![Open](https://img.shields.io/badge/Open-238636?style=flat-square) |
+| **GenAI : Heterogeneous LTX text-to-video inference**<br>Add a sample for heterogeneous execution of the LTX video generation model. | [#4225](https://github.com/openvinotoolkit/openvino.genai/issues/4225) | [#4238](https://github.com/openvinotoolkit/openvino.genai/pull/4238) | ![Approved](https://img.shields.io/badge/Review-Approved-238636?style=flat-square) |
+| **GenAI : Speculative decoding metrics**<br>Extend `llm_bench` and WWB reporting with speculative decoding metrics. | [#3805](https://github.com/openvinotoolkit/openvino.genai/issues/3805) | [#4248](https://github.com/openvinotoolkit/openvino.genai/pull/4248) | ![Approved](https://img.shields.io/badge/Review-Approved-238636?style=flat-square) |
+| **GenAI : SmolLM & SmolLM2 checkpoint documentation**<br>Document the checkpoints used in sample tests. | [#4705](https://github.com/openvinotoolkit/openvino.genai/issues/4705) | [#4706](https://github.com/openvinotoolkit/openvino.genai/pull/4706) | ![Merged](https://img.shields.io/badge/Merged-8957E5?style=flat-square) |
+| **GenAI : NaN handling in WWB accuracy validation**<br>Track an accuracy-check bug where NaN similarity incorrectly passes validation. | [#4729](https://github.com/openvinotoolkit/openvino.genai/issues/4729) | — | ![Issue tracked](https://img.shields.io/badge/Issue-Tracked-6E7681?style=flat-square) |
+
+---
 
 ### 🏅 More milestones
 
