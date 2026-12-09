@@ -61,10 +61,6 @@ Contributing to **Intel OpenVINO** and **OpenVINO GenAI**, with a focus on infer
 
 [![LLM4S](https://img.shields.io/badge/LLM4S-AI%20Framework-DC322F?style=flat-square&logo=scala&logoColor=white)](https://github.com/llm4s/llm4s)
 
-Contributing to **LLM4S**, a Scala-based framework for building LLM-powered applications and AI agents, with a focus on agent execution, checkpoint recovery, LLM evaluation, safety guardrails and observability.
-
-[![LLM4S](https://img.shields.io/badge/LLM4S-AI%20Framework-DC322F?style=flat-square&logo=scala&logoColor=white)](https://github.com/llm4s/llm4s)
-
 Contributing to **LLM4S**, a Scala-based framework for building LLM-powered applications and AI agents, with a focus on agent execution, checkpoint recovery, LLM evaluation, safety guardrails, agent configuration and observability.
 
 | Contribution | Issue | Pull request | Status |
