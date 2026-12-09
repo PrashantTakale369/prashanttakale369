@@ -63,25 +63,30 @@ Contributing to Intel OpenVINO and OpenVINO GenAI, with a focus on inference cor
 
 </details>
 
+
 ### LLM4S
 
-Contributing to LLM4S, a Scala-based framework for building LLM-powered applications and AI agents, with a focus on agent execution, checkpoint recovery, LLM evaluation, safety guardrails, agent configuration and observability.
+Contributing to [LLM4S](https://github.com/llm4s/llm4s), a Scala-based framework for building LLM-powered applications and AI agents, with a focus on agent infrastructure, database concurrency, semantic memory, MCP protocols, checkpoint recovery, LLM evaluation, safety guardrails and observability.
 
 <details>
-<summary><b>View Contributions (6)</b></summary>
+<summary><b>View Contributions (9)</b></summary>
 
 <br>
 
 | Contribution | Issue | Pull Request | Status |
 |---|---|---|---|
-| **Deep Research : Offline execution and checkpoint recovery** <br> Enable deterministic offline agent execution and validate SQLite checkpoint recovery without API credentials. | [#3660](https://github.com/llm4s/llm4s/issues/3660) | [#3739](https://github.com/llm4s/llm4s/pull/3739) | 🟣 Merged |
-| **AI Safety : LLM-as-judge guardrail** <br> Add a deterministic offline LLM safety evaluation example covering acceptance, rejection and malformed judge scores. | [#3516](https://github.com/llm4s/llm4s/issues/3516) | [#3745](https://github.com/llm4s/llm4s/pull/3745) | 🟣 Merged |
-| **Guardrails : MatchView index mapping correctness** <br> Add 13 tests covering Unicode normalization, UTF-16 boundaries and PII and secret detection span mapping. | [#3622](https://github.com/llm4s/llm4s/issues/3622) | [#3742](https://github.com/llm4s/llm4s/pull/3742) | 🟣 Merged |
-| **Agent Harness : Summarization and subagent configuration** <br> Validate summarization configuration, preservation of unrelated settings and subagent availability through regression and mutation testing. | [#3474](https://github.com/llm4s/llm4s/issues/3474) | [#3752](https://github.com/llm4s/llm4s/pull/3752) | 🟣 Merged |
+| **Agent Infrastructure : PostgreSQL vector write-back deadlock prevention** <br> Resolve transaction-level deadlocks in semantic memory vector write-back using independent transactions, regression tests and deterministic database lock-cycle integration scenarios. | [#3679](https://github.com/llm4s/llm4s/issues/3679) | [#3766](https://github.com/llm4s/llm4s/pull/3766) | 🟢 Open |
+| **MCP : Server-Sent Events parsing correctness** <br> Extend SSE parser coverage for multiline data, event types, whitespace, stream termination and size boundaries, with regression validation. | [#3499](https://github.com/llm4s/llm4s/issues/3499) | [#3765](https://github.com/llm4s/llm4s/pull/3765) | 🟢 Open |
+| **Agent Memory : Multi-tenant semantic memory and cross-thread recall** <br> Implement a deterministic offline semantic memory example demonstrating cross-thread recall, tenant isolation and independent memory stores without external API credentials. | [#3570](https://github.com/llm4s/llm4s/issues/3570) | [#3764](https://github.com/llm4s/llm4s/pull/3764) | 🟢 Open |
+| **Agent Harness : Summarization and subagent configuration** <br> Validate summarization configuration, preservation of unrelated settings and subagent availability through regression and mutation testing. | [#3474](https://github.com/llm4s/llm4s/issues/3474) | [#3752](https://github.com/llm4s/llm4s/pull/3752) | 🟢 Open |
 | **Agent Harness : File tool limits and boundary validation** <br> Add 11 regression tests covering default values, configuration setters, setter chaining and lower-bound validation, verified against eight independent mutations. | [#3469](https://github.com/llm4s/llm4s/issues/3469) | [#3746](https://github.com/llm4s/llm4s/pull/3746) | 🟣 Merged |
+| **AI Safety : LLM-as-judge guardrail** <br> Add a deterministic offline LLM safety evaluation example covering acceptance, rejection and malformed judge scores. | [#3516](https://github.com/llm4s/llm4s/issues/3516) | [#3745](https://github.com/llm4s/llm4s/pull/3745) | 🟣 Merged |
 | **Observability : Failed-span detection and regression testing** <br> Correct trace filtering examples and validate failed tool span detection through regression tests. | [#3598](https://github.com/llm4s/llm4s/issues/3598) | [#3744](https://github.com/llm4s/llm4s/pull/3744) | 🟣 Merged |
+| **Guardrails : MatchView index mapping correctness** <br> Add 13 tests covering Unicode normalization, UTF-16 boundaries and PII and secret detection span mapping. | [#3622](https://github.com/llm4s/llm4s/issues/3622) | [#3742](https://github.com/llm4s/llm4s/pull/3742) | 🟣 Merged |
+| **Deep Research : Offline execution and checkpoint recovery** <br> Enable deterministic offline agent execution and validate SQLite checkpoint recovery without API credentials. | [#3660](https://github.com/llm4s/llm4s/issues/3660) | [#3739](https://github.com/llm4s/llm4s/pull/3739) | 🟣 Merged |
 
 </details>
+
 
 ---
 
