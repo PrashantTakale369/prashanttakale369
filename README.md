@@ -46,10 +46,10 @@ I write about the *engineering decisions* behind the numbers: what we measured, 
 
 ### OpenVINO · OpenVINO GenAI
 
-Contributing to Intel OpenVINO and OpenVINO GenAI, with a focus on inference correctness, heterogeneous execution, speculative decoding and benchmarking.
+Contributing to [Intel](https://www.intel.com/content/www/us/en/developer/tools/openvino-toolkit/overview.html) : [OpenVINO](https://github.com/openvinotoolkit/openvino) and [OpenVINO GenAI](https://github.com/openvinotoolkit/openvino.genai), with a focus on inference correctness, heterogeneous execution, speculative decoding and benchmarking.
 
 <details>
-<summary><b>View Contributions (5)</b></summary>
+<summary><a href="#"><b>View Contributions </b></a></summary>
 
 <br>
 
@@ -69,7 +69,8 @@ Contributing to Intel OpenVINO and OpenVINO GenAI, with a focus on inference cor
 Contributing to [LLM4S](https://github.com/llm4s/llm4s), a Scala-based framework for building LLM-powered applications and AI agents, with a focus on agent infrastructure, database concurrency, semantic memory, MCP protocols, checkpoint recovery, LLM evaluation, safety guardrails and observability.
 
 <details>
-<summary><b>View Contributions (9)</b></summary>
+
+<summary><a href="#"><b>View Contributions </b></a></summary>
 
 <br>
 
