@@ -55,11 +55,11 @@ Contributing to [Intel](https://www.intel.com/content/www/us/en/developer/tools/
 
 | Contribution | Issue | Pull Request | Status |
 |---|---|---|---|
-| **ARM64 : Preserve i32 arithmetic and comparison precision** <br> Address silent precision loss above 2²⁴ in CPU elementwise operations. | [#39337](https://github.com/openvinotoolkit/openvino/issues/39337) | [#39602](https://github.com/openvinotoolkit/openvino/pull/39602) | Approved |
-| **GenAI : Heterogeneous LTX text-to-video inference** <br> Add a sample for heterogeneous execution of the LTX video generation model. | [#4225](https://github.com/openvinotoolkit/openvino.genai/issues/4225) | [#4238](https://github.com/openvinotoolkit/openvino.genai/pull/4238) | Approved |
+| **ARM64 : Preserve i32 arithmetic and comparison precision** <br> Address silent precision loss above 2²⁴ in CPU elementwise operations. | [#39337](https://github.com/openvinotoolkit/openvino/issues/39337) | [#39602](https://github.com/openvinotoolkit/openvino/pull/39602) | Merged |
 | **GenAI : Speculative decoding metrics** <br> Extend llm_bench and WWB reporting with speculative decoding metrics. | [#3805](https://github.com/openvinotoolkit/openvino.genai/issues/3805) | [#4248](https://github.com/openvinotoolkit/openvino.genai/pull/4248) | Merged |
 | **GenAI : SmolLM & SmolLM2 checkpoint documentation** <br> Document the checkpoints used in sample tests. | [#4705](https://github.com/openvinotoolkit/openvino.genai/issues/4705) | [#4706](https://github.com/openvinotoolkit/openvino.genai/pull/4706) | Merged |
-| **GenAI : NaN handling in WWB accuracy validation** <br> Track an accuracy-check bug where NaN similarity incorrectly passes validation. | [#4729](https://github.com/openvinotoolkit/openvino.genai/issues/4729) | — | Issue tracked |
+| **GenAI : Heterogeneous LTX text-to-video inference** <br> Add a sample for heterogeneous execution of the LTX video generation model. | [#4225](https://github.com/openvinotoolkit/openvino.genai/issues/4225) | [#4238](https://github.com/openvinotoolkit/openvino.genai/pull/4238) | Approved |
+
 
 </details>
 
