@@ -42,10 +42,10 @@ Contributing to [Intel](https://www.intel.com/content/www/us/en/developer/tools/
 | Contribution | Issue | Pull Request | Status |
 |---|---|---|---|
 | **ARM64 : Preserve i32 arithmetic and comparison precision** <br> Address silent precision loss above 2²⁴ in CPU elementwise operations. | [#39337](https://github.com/openvinotoolkit/openvino/issues/39337) | [#39602](https://github.com/openvinotoolkit/openvino/pull/39602) | Merged |
+| **ARM64 : Preserve i32 output narrowing after elementwise operations** <br> Preserve integer conversion semantics for i32 to i8/u8, preventing incorrect rounding and clamping caused by floating-point conversion. | [#41098](https://github.com/openvinotoolkit/openvino/issues/41098) | [#41101](https://github.com/openvinotoolkit/openvino/pull/41101) | Merged |
 | **GenAI : Speculative decoding metrics** <br> Extend llm_bench and WWB reporting with speculative decoding metrics. | [#3805](https://github.com/openvinotoolkit/openvino.genai/issues/3805) | [#4248](https://github.com/openvinotoolkit/openvino.genai/pull/4248) | Merged |
 | **GenAI : SmolLM & SmolLM2 checkpoint documentation** <br> Document the checkpoints used in sample tests. | [#4705](https://github.com/openvinotoolkit/openvino.genai/issues/4705) | [#4706](https://github.com/openvinotoolkit/openvino.genai/pull/4706) | Merged |
 | **GenAI : Heterogeneous LTX text-to-video inference** <br> Add a sample for heterogeneous execution of the LTX video generation model. | [#4225](https://github.com/openvinotoolkit/openvino.genai/issues/4225) | [#4238](https://github.com/openvinotoolkit/openvino.genai/pull/4238) | Approved |
-
 
 </details>
 
